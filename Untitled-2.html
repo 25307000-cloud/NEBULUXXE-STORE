@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>NEBULUXXE STORE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00c3ff;
+        }
+
+        .productos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .producto {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .producto img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .precio {
+            font-size: 18px;
+            color: green;
+            font-weight: bold;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background-color: #0077ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .boton:hover {
+            background-color: #005ecb;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Tienda Online</h1>
+    <p>La mejor calidad al mejor precio</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Productos</a>
+    <a href="#">Ofertas</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="productos">
+
+    <div class="producto">
+         <img src="ace ultra" alt="">
+        <h3>Producto 1</h3>
+        <p>Descripción breve del producto.</p>
+        <p class="precio">$25.00</p>
+        <a href="#" class="boton">Comprar</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/250" alt="Producto 2">
+        <h3>Producto 2</h3>
+        <p>Descripción breve del producto.</p>
+        <p class="precio">$40.00</p>
+        <a href="#" class="boton">Comprar</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/250" alt="Producto 3">
+        <h3>Producto 3</h3>
+        <p>Descripción breve del producto.</p>
+        <p class="precio">$60.00</p>
+        <a href="#" class="boton">Comprar</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Mi Tienda Online | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
